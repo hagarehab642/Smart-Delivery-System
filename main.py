@@ -1,5 +1,7 @@
 import copy
 
+# Classes
+
 
 class DeliveryAddress:
     def __init__(self, city, street, building_number):
@@ -96,6 +98,7 @@ class DeliveryCenter:
         return False
 
 
+# main
 def read_number(prompt, cast):
     while True:
         try:
@@ -166,5 +169,4 @@ def main():
     print("Clone:                        ", clone.get_full_address())
 
 
-if __name__ == "__main__":
-    main()
+main()
